@@ -1,0 +1,4 @@
+.env*
+*.har
+evidencias/**/*.har
+.DS_Store
